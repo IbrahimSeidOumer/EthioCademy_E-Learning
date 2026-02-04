@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border-color: #e5e7eb;
+}
+
+:root {
+  --cream: #FFFEFC;
+  --teal: #5DCCCC;
+  --teal-dark: #4AB8B8;
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+}
+
+:root{
+  --animate-spin: spin 1s linear infinite;
+}
+.animatefade-in {
+  animation: fade-in 1s var(--animation-delay, 0s) ease-in forwards;
+}
+
+.animatefade-up {
+  animation: fade-up 1s var(--animation-delay, 0s) ease-in forwards;
+}
+.animate-marquee {
+  animation: marquee var(duration) linear infinite;
+}
+.animate-marquee-vertical {
+  animation: marquee-vertical var(duration) linear infinite;
+}
+.animate-shimmer {
+  animation: shimer 8s infinite;
+}
+.animate-spin {
+  animation: var(--animate-spin);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes image-glow{
+   0%{
+    opacity: 0;
+    animation-timing-function: cubic-bezier(0.74, 0.25, 0.76, 1);
+   }
+   10% {
+    opacity: 0.7;
+    animation-timing-function: cubic-bezier(0.12, 0.01, 0.08, 0.95);
+   }
+   to {
+    opacity: 0.4;
+   }
+}
+
+@keyframes fade-in {
+  0%  {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-up {
+  0%  {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes shimer{
+  0%,
+  90%,
+  to {
+    background-position: calc(-100% -var(-shimer-width)) 0;
+  }
+  30%,
+  60% {
+    background-position: calc(100% + var(-shimer-width)) 0; 
+  }
+}
+@keyframes marquee {
+  0% {
+    transform: translate(0%);
+  }
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes marquee-vertical {
+  0% {
+    transform: translate(0);
+  }
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--cream);
+  color: var(--gray-900);
+  line-height: 1.5;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+p,
+span,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+button,
+label,
+td,
+th {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+pre,
+code {
+  overflow-x: auto;
+  white-space: pre;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+}

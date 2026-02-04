@@ -1,0 +1,266 @@
+.forgot-container {
+  min-height: 100vh;
+  background-color: var(--cream);
+  overflow: hidden;
+}
+
+.forgot-wrapper {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+@media (min-width: 1024px) {
+  .forgot-wrapper {
+    padding: 3rem 1rem;
+  }
+}
+
+.forgot-header {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .forgot-header {
+    margin-bottom: 3rem;
+  }
+}
+
+.forgot-nav {
+  display: flex;
+  gap: 0;
+}
+
+.nav-btn {
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: var(--teal);
+  background-color: transparent;
+  font-family: inherit;
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-btn:hover {
+  color: var(--teal-dark);
+  text-decoration: underline;
+}
+
+.forgot-content {
+  display: grid;
+  max-width: 80rem;
+  margin: 0 auto;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .forgot-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+}
+
+.forgot-illustration {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  order: 2;
+}
+
+@media (min-width: 1024px) {
+  .forgot-illustration {
+    order: 1;
+  }
+}
+
+.illustration-img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  aspect-ratio: 829 / 593;
+  object-fit: contain;
+  border-radius: 7.5rem;
+}
+
+@media (min-width: 1024px) {
+  .illustration-img {
+    border-radius: 12.375rem;
+  }
+}
+
+.forgot-form-wrapper {
+  order: 1;
+}
+
+@media (min-width: 1024px) {
+  .forgot-form-wrapper {
+    order: 2;
+  }
+}
+
+.forgot-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .forgot-form {
+    gap: 1.5rem;
+  }
+}
+
+.form-header {
+  margin-bottom: 1rem;
+}
+
+.form-subtitle {
+  font-size: 0.75rem;
+  color: var(--gray-500);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+@media (min-width: 1024px) {
+  .form-subtitle {
+    font-size: 0.875rem;
+  }
+}
+
+.form-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gray-900);
+}
+
+@media (min-width: 1024px) {
+  .form-title {
+    font-size: 1.875rem;
+  }
+}
+
+.form-description {
+  font-size: 0.875rem;
+  color: var(--gray-600);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--gray-700);
+  margin-bottom: 0.5rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  background-color: white;
+  border: 1px solid rgba(93, 204, 204, 0.3);
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  transition: border-color 0.3s ease;
+  color: var(--gray-900);
+}
+
+.form-input::placeholder {
+  color: var(--gray-400);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--teal);
+}
+
+.form-submit {
+  padding-top: 1rem;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #49BBBD;
+  color: rgb(255, 255, 255);
+  padding: 0.875rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  font-size: 1rem;
+}
+
+.submit-btn:hover {
+  background-color: #fa6723;
+}
+
+.submit-btn:disabled {
+  background-color: #49BBBD;
+  cursor: not-allowed;
+}
+
+.success-message {
+  background-color: #49BBBD;
+  color: #065f46;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #6ee7b7;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.error-message {
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #fca5a5;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.form-footer {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--gray-600);
+  margin-top: 1.5rem;
+}
+
+.footer-link {
+  color: var(--teal);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: var(--teal-dark);
+  text-decoration: underline;
+}
+
+
+
+
+
+
+
